@@ -1,0 +1,17 @@
+# Parsed and safely rendered by scripts/render-model-paths.sh.
+# Values are intentionally null here; no textual substitution is used.
+comfyui_data:
+  is_default: true
+  base_path: null
+  diffusion_models: null
+  checkpoints: null
+  text_encoders: null
+  clip: null
+  clip_vision: null
+  vae: null
+  loras: null
+  controlnet: null
+  ipadapter: null
+  insightface: null
+  facerestore_models: null
+  upscale_models: null

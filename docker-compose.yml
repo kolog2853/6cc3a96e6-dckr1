@@ -1,0 +1,31 @@
+name: comfyui-flux
+
+services:
+  comfyui:
+    build:
+      context: .
+      args:
+        INCLUDE_OPTIONAL_NODES: ${INCLUDE_OPTIONAL_NODES:-false}
+    image: comfyui-flux:local-cu128
+    init: false
+    gpus: all
+    ports:
+      - "${COMFYUI_PORT:-8188}:8188"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_DIR: /data
+      COMFYUI_HOST: 0.0.0.0
+      COMFYUI_PORT: 8188
+      COMFYUI_CUDA_DEVICE: ${COMFYUI_CUDA_DEVICE:-0}
+    volumes:
+      - ./data:/data
+    shm_size: "8gb"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/usr/local/lib/comfyui-flux/healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 5

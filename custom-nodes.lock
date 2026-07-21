@@ -1,0 +1,7 @@
+# name<TAB>repository_url<TAB>commit_sha<TAB>target_directory<TAB>requirements_path
+ComfyUI-ReActor	https://github.com/Gourieff/ComfyUI-ReActor.git	6ad6b35a4df250d14cb2abf0808c9ffedf59f747	ComfyUI-ReActor	requirements.txt
+ComfyUI-Impact-Pack	https://github.com/ltdrdata/ComfyUI-Impact-Pack.git	429d0159ad429e64d2b3916e6e7be9c22d025c3c	ComfyUI-Impact-Pack	requirements.txt
+comfyui_controlnet_aux	https://github.com/Fannovel16/comfyui_controlnet_aux.git	e8b689a513c3e6b63edc44066560ca5919c0576e	comfyui_controlnet_aux	requirements.txt
+rgthree-comfy	https://github.com/rgthree/rgthree-comfy.git	27b4f4cdcf3b127c29d5d8135ac1536ecbd4c383	rgthree-comfy	requirements.txt
+ComfyUI-KJNodes	https://github.com/kijai/ComfyUI-KJNodes.git	e27a505b3ba6ce42687fe00500deda103d9d6071	ComfyUI-KJNodes	requirements.txt
+ComfyUI_essentials	https://github.com/cubiq/ComfyUI_essentials.git	9d9f4bedfc9f0321c19faf71855e228c93bd0dc9	ComfyUI_essentials	requirements.txt

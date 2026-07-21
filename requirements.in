@@ -1,0 +1,37 @@
+# Direct requirements aggregated from the pinned ComfyUI and mandatory nodes.
+# Exact transitive resolution is in requirements.lock.txt.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+torchaudio==2.11.0+cu128
+comfyui-frontend-package==1.45.21
+comfyui-workflow-templates==0.11.12
+comfyui-embedded-docs==0.5.8
+comfyui-manager==4.2.2
+comfy-kitchen==0.2.22
+comfy-aimdo==0.4.10
+onnxruntime-gpu==1.23.2
+insightface==0.7.3
+facexlib==0.3.0
+diffusers==0.32.2
+numpy==1.26.4
+transformers==4.50.3
+tokenizers==0.21.1
+aiohttp==3.11.18
+av==16.0.1
+albumentations==1.4.24
+onnx==1.17.0
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+segment-anything==1.0
+ultralytics==8.3.89
+scikit-image==0.25.2
+mediapipe==0.10.21
+fvcore==0.1.5.post20221221
+omegaconf==2.3.0
+trimesh[easy]==4.6.4
+rembg==2.0.65
+pixeloe==0.1.4
+transparent-background==1.3.4
+sam-2 @ git+https://github.com/facebookresearch/sam2.git@2b90b9f5ceec907a1c18123530e92e794ad901a4

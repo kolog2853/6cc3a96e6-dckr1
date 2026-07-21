@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+data/
+*.log
+*.part
+pip-resolve-report.json
+torch-linux-report.json
+.requirements.resolve.in
+.torch-resolve.in
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+data
+**/__pycache__
+**/*.py[cod]
+*.log
+pip-resolve-report.json
+torch-linux-report.json
+.requirements.resolve.in
+.torch-resolve.in
+README.md
+THIRD_PARTY_NOTICES.md

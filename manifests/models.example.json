@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "path": "models/diffusion_models/REPLACE_WITH_MODEL.safetensors",
+      "url": "https://huggingface.co/REPLACE/resolve/COMMIT/REPLACE_WITH_MODEL.safetensors",
+      "size_bytes": 1,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "license": "REVIEW_MODEL_LICENSE_BEFORE_USE"
+    }
+  ]
+}
